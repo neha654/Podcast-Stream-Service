@@ -1,0 +1,22 @@
+node_modules/
+.env
+*.log
+dist/
+.vscode/
+.DS_Store
+backend/.env
+frontend/.env
+local_playlists/
+local_podcasts/
+
+.vercel
+.env*
+
+# Uploaded user files (audio, images) — too large for Git
+backend/uploads/*.mp3
+backend/uploads/*.mp4
+backend/uploads/*.jpg
+backend/uploads/*.jpeg
+backend/uploads/*.png
+backend/uploads/*.webp
+backend/uploads/*.gif
